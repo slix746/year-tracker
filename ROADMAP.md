@@ -3,7 +3,7 @@
 Planned features for Year Tracker.
 
 ## Done
-- [x] GitHub Pages (live at housofalex.github.io/year-tracker)
+- [x] GitHub Pages (live at slix746.github.io/year-tracker)
 - [x] Year switch
 - [x] License
 - [x] Streak counter

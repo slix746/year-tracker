@@ -4,7 +4,7 @@
 
 A minimalist habit tracker for the whole year. No noise.
 
-**Live:** https://housofalex.github.io/year-tracker/
+**Live:** https://slix746.github.io/year-tracker/
 
 ## Idea
 
